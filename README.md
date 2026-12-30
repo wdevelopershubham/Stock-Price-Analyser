@@ -22,4 +22,4 @@ using Pandas time series tools.
 
 Then open the notebook and run all cells.
 
-Project idea: https://roadmap.sh/projects/stock-price-time-series
+
